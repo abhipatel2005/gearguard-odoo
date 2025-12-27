@@ -1,0 +1,31 @@
+{
+  "name": "gearguard-backend",
+  "version": "1.0.0",
+  "description": "Backend API for GearGuard Maintenance Management System",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch socket-server.js",
+    "start": "node socket-server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "keywords": [
+    "maintenance",
+    "management",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "socket-io": "^1.0.0",
+    "socket.io-client": "^4.8.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

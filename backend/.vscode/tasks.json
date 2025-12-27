@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Restart backend server",
+			"type": "shell",
+			"command": "npm run restart || npm run dev || node server.js",
+			"args": [],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
